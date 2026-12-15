@@ -22,9 +22,14 @@ The window shows, side by side:
 | Tilt history | Tilt versus time plot |
 
 
-https://github.com/user-attachments/assets/d6347d57-125b-47ef-becb-447b4e22c8b8
+## Demonstration
 
-results/front_20261215_084904.mp4
+
+<video src="https://github.com/user-attachments/assets/a8c142c6-a2cf-4887-a0a6-99b7eecef4ae" controls width="800"></video>
+
+
+https://github.com/user-attachments/assets/a8c142c6-a2cf-4887-a0a6-99b7eecef4ae
+
 
 ## Geometry
 
