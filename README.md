@@ -24,6 +24,7 @@ The window shows, side by side:
 
 https://github.com/user-attachments/assets/d6347d57-125b-47ef-becb-447b4e22c8b8
 
+results/front_20261215_084904.mp4
 
 ## Geometry
 
