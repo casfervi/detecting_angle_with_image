@@ -22,7 +22,7 @@ top in the image (+X for video A, +Y for video B).
 
 Usage:
   python cable_angle.py -a front.mp4
-  python cable_angle.py -a front.mp4 -b side.mp4 --csv result.csv --save out.mp4
+  python cable_angle.py -a front.mp4 -b side.mp4 --save_results
   python cable_angle.py -a front.mp4 -b side.mp4 --bright      # bright cable on dark background
 
 Keys: q/ESC quit | SPACE pause | r reset maximum
