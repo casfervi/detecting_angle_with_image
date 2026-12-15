@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/7588bf91-362f-4643-8d09-5d83892ae6c3
+
 # Cable Angle
 
 Measure the angle of a **hanging cable relative to the vertical (normal)** from one or two videos, with a live dashboard.
@@ -22,12 +26,12 @@ The window shows, side by side:
 | Tilt history | Tilt versus time plot |
 
 
-
-https://github.com/user-attachments/assets/c05254b1-b17c-4231-b3a2-3b9131784dc7
-
+https://github.com/user-attachments/assets/d6347d57-125b-47ef-becb-447b4e22c8b8
 
 
 ## Geometry
+
+<img width="1600" height="896" alt="geometry" src="https://github.com/user-attachments/assets/f998558a-6a4b-4160-8512-c8b002b4a0d4" />
 
 - Video B should be filmed roughly **90° from video A** (e.g. one camera in front, one at the side).
 - Sign convention: the angle is positive when the **bottom of the cable is displaced to the right of its top** in the image (+X for video A, +Y for video B).
