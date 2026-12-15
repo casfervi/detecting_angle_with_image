@@ -144,6 +144,7 @@ A summary with the maximum tilt, the angles at that moment, and the azimuth is p
 - The angle is the mean direction of the visible cable inside the ROI. For a strongly curved cable, restrict the ROI to the section of interest.
 - Accuracy depends on how perpendicular the two views are and how well the camera is aligned with the vertical. Lens distortion is not corrected.
 - The segmentation assumes the cable is the largest dark (or bright, with `--bright`) object in the ROI.
+- SAM, YOLO or other models could be used to image mask and angle determination.
 - The two videos are paired frame by frame, with no automatic time synchronization.
 
 ## Testing with synthetic data
