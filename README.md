@@ -25,7 +25,10 @@ The window shows, side by side:
 ## Demonstration
 
 
-https://github.com/user-attachments/assets/dc9bc1fe-30db-4dbc-a642-b78555873d26
+
+
+https://github.com/user-attachments/assets/9dc75d61-4c07-4ce2-b35b-3858bec53625
+
 
 
 
