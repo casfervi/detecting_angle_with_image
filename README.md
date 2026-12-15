@@ -23,17 +23,11 @@ The window shows, side by side:
 
 
 
-## Geometry
+https://github.com/user-attachments/assets/c05254b1-b17c-4231-b3a2-3b9131784dc7
 
-```
-        Z (vertical, gravity)
-        |
-        |   Video A looks along Y  ->  sees X and Z  ->  angle XZ
-        |   Video B looks along X  ->  sees Y and Z  ->  angle YZ
-        +-------- Y
-       /
-      X
-```
+
+
+## Geometry
 
 - Video B should be filmed roughly **90° from video A** (e.g. one camera in front, one at the side).
 - Sign convention: the angle is positive when the **bottom of the cable is displaced to the right of its top** in the image (+X for video A, +Y for video B).
