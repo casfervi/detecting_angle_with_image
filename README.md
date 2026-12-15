@@ -1,7 +1,3 @@
-
-
-https://github.com/user-attachments/assets/7588bf91-362f-4643-8d09-5d83892ae6c3
-
 # Cable Angle
 
 Measure the angle of a **hanging cable relative to the vertical (normal)** from one or two videos, with a live dashboard.
